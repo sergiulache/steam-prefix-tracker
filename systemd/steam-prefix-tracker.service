@@ -1,0 +1,9 @@
+[Unit]
+Description=Steam Prefix Tracker Updater
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/YOUR_USERNAME/.local/bin/steam-prefix-tracker update
+StandardOutput=journal
+StandardError=journal

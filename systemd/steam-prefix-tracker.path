@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch for Steam shortcuts.vdf changes
+After=network.target
+
+[Path]
+PathModified=/home/YOUR_USERNAME/.local/share/Steam/userdata/*/config/shortcuts.vdf
+Unit=steam-prefix-tracker.service
+
+[Install]
+WantedBy=default.target
